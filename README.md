@@ -11,6 +11,40 @@ I am currently a Principal Geomatics Engineer at the Singapore Land Authority an
 I specialise in Geographic Information Systems (GIS), Remote Sensing, Data Science, and Agent-Based Modelling. \
 For opportunities or collaboration, I can be contacted via [LinkedIn](https://www.linkedin.com/in/james-tan-song-en-76b73418a/)
 
+### Day 30: Pen and Paper
+ 
+I can't draw or write artistically, so for this theme I usually poke fun at a part of life instead. Previously it was the Isle of Unemployment, while this time it is the Atlas of the Unattached.
+
+Since it is the last day, I'd like to end off with a little recap and reflection. A big thank you to everyone who has supported me along the way, whether through comments, private messages, or simply following along with my maps throughout the month. It's been great seeing the creativity and talent on display this year, and I feel the quality and diversity of maps have continued to grow compared to previous editions.
+
+![Day 30](Day%2030/Day%2030.png)
+
+### Day 29: Raster
+ 
+I just got back from a weekend trip. I wanted to try InSAR.dev to look at ground movement from volcanic eruptions, but I ran out of time to process and make sense of the results. So I reused last year's code and made a Relative Elevation Model (REM) of Peru's Ucayali River instead of New Zealand's Waimakariri River.
+ 
+An REM shows ground height relative to the river's own surface, which makes old channels, oxbow lakes and meander scars on the floodplain stand out. The river itself is the dark ribbon, and the pale, warm areas are higher ground.
+
+![Day 29](Day%2029/Day%2029.png)
+
+### Day 28: Senses: Feelings
+ 
+For today's theme, I was debating between two possible approaches. The first was to interpret feeling in a more literal, tactile sense of assigning different material textures to map features (e.g. asphalt for roads and bricks for buildings) to create a map that represents the sense of touch. The second was to explore feelings in an emotional sense. In the end, I went with the latter approach.
+
+Taking inspiration from Inside Out 2, I mapped places across the contiguous United States associated with the nine emotions featured in the film, excluding Nostalgia. These include Joy, Sadness, Anger, Fear, Disgust, Anxiety, Envy, Embarrassment and Ennui. The places don't necessarily have to represent the emotion itself as names and words associated with each feeling were fair game too.
+
+![Day 28](Day%2028/Day%2028.png)
+
+### Day 27: A New Tool
+ 
+A relatively simple map today as I spent some time exploring RustGIS. I'm also flying off for the weekend, so time was a little limited and did a simple OpenStreetMap plotting of Venice.
+
+My first impression is that its interface feels somewhat familiar to ArcGIS users, which could make it an interesting option for those exploring open-source GIS alternatives. A few things caught my attention: 1) The interface seems relatively intuitive and easy to navigate at first glance; 2) the availability of basemaps for other planets is a pretty interesting feature; 3) access to commonly used data sources and tools, including OpenStreetMap, Copernicus and Hugging Face makes it convenient to explore different workflows in one place.
+
+Disclaimer that this was only a brief first look. I haven't had the opportunity to test its performance in depth, assess the consistency of results across platforms, or understand how it differentiates itself from other established open-source GIS platforms such as QGIS.
+
+![Day 27](Day%2027/Day%2027.png)
+
 ### Day 26: Water
  
 The Spilhaus projection is one of my favourites for artistic reasons as it shows the oceans as one continuous body of water instead of being split up by the continents.
