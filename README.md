@@ -15,7 +15,7 @@ For opportunities or collaboration, I can be contacted via [LinkedIn](https://ww
  
 I can't draw or write artistically, so for this theme I usually poke fun at a part of life instead. Previously it was the Isle of Unemployment, while this time it is the Atlas of the Unattached.
 
-Since it is the last day, I'd like to end off with a little recap and reflection. A big thank you to everyone who has supported me along the way, whether through comments, private messages, or simply following along with my maps throughout the month. It's been great seeing the creativity and talent on display this year, and I feel the quality and diversity of maps have continued to grow compared to previous editions.
+Since it is the last day, a big thank you to everyone who has supported me along the way, whether through comments, private messages, or simply following along with my maps throughout the month. It's been great seeing the creativity and talent on display this year, and I feel the quality and diversity of maps have continued to grow compared to previous editions. Signing off from #30DayMapChallenge 2026
 
 ![Day 30](Day%2030/Day%2030.png)
 
